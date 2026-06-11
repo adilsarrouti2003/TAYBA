@@ -1,0 +1,6 @@
+{
+  "name": "Taiba Hut Restaurant & Café",
+  "description": "A premium, fully responsive Front-End website for Taiba Hut Restaurant & Café located in Benslimane, Morocco featuring dark/light modes and quadruple translations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

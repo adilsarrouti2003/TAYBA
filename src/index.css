@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;500;600;700;800;900&family=Cinzel:wght@400;500;600;700;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", "Times New Roman", serif;
+  --font-display: "Cinzel", serif;
+  --font-sans: "Plus Jakarta Sans", "Cairo", "Alexandria", system-ui, sans-serif;
+  
+  --color-gold-50: #fbf7ee;
+  --color-gold-100: #f4eaaf;
+  --color-gold-200: #e2c079;
+  --color-gold-300: #d4ab53;
+  --color-gold-400: #c1932f;
+  --color-gold-500: #b38421;
+  --color-gold-600: #936b17;
+  --color-gold-700: #75550f;
+  --color-gold-800: #563e08;
+  --color-gold-900: #382802;
+
+  --color-coffee-50: #fcfbfa;
+  --color-coffee-100: #f4edf0;
+  --color-coffee-200: #e2ccb2;
+  --color-coffee-300: #cca57e;
+  --color-coffee-400: #b18153;
+  --color-coffee-500: #8c5d31;
+  --color-coffee-600: #6a4421;
+  --color-coffee-700: #4e3117;
+  --color-coffee-800: #321e0e;
+  --color-coffee-950: #1a0f07;
+
+  --color-luxury-dark: #0d0906;
+  --color-luxury-light: #faf8f5;
+  --color-luxury-charcoal: #191410;
+}
+
+/* Custom Base Smoothness and Elegant Styles */
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Luxury Card Background Effects */
+.glass-panel-dark {
+  background: rgba(26, 15, 7, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(179, 132, 33, 0.15);
+}
+
+.glass-panel-light {
+  background: rgba(250, 248, 245, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(140, 93, 49, 0.1);
+}
+
+/* Symmetrical elegant scrollbar for luxury brand websites */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1a0f07;
+}
+::-webkit-scrollbar-thumb {
+  background: #bd8e46;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #fff;
+}
+
+/* Animation utilities */
+@keyframes gold-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, #b38421 25%, #f4eaaf 50%, #b38421 75%);
+  background-size: 200% auto;
+  animation: gold-shimmer 6s linear infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
