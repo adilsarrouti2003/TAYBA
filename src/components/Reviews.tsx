@@ -67,13 +67,8 @@ export default function Reviews({ currentLang, darkMode }: ReviewsProps) {
             {/* Author Avatar & Specs */}
             <div className="flex flex-col items-center">
               
-              <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-gold-500 p-0.5 shadow-xl mb-3 hover:scale-105 transition-transform duration-300">
-                <img 
-                  src={currentReview.avatar} 
-                  alt={currentReview.name[currentLang]} 
-                  className="w-full h-full object-cover rounded-full"
-                  referrerPolicy="no-referrer"
-                />
+              <div className="w-16 h-16 rounded-full border-2 border-gold-500 shadow-xl mb-3 hover:scale-105 transition-transform duration-300 flex items-center justify-center bg-gradient-to-br from-gold-600/30 to-gold-400/10 text-gold-400 font-serif font-black text-2xl select-none">
+                <span>{currentReview.name['en'] ? currentReview.name['en'].charAt(0) : 'T'}</span>
               </div>
 
               <h3 className="font-serif text-base font-bold text-coffee-950 dark:text-white leading-tight">

@@ -33,7 +33,7 @@ export default function Hero({ currentLang }: HeroProps) {
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-gradient-to-t from-luxury-dark via-luxury-dark/60 to-luxury-dark/80 z-10"></div>
         <img 
-          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1600&auto=format&fit=crop" 
+          src="/images/image_28.png" 
           alt="Taiba Hut Luxury Ambience" 
           className="w-full h-full object-cover scale-[1.05] filter brightness-75 select-none"
           referrerPolicy="no-referrer"

@@ -506,7 +506,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 90,
     rating: 4.9,
     category: 'Pizza',
-    image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_21.png'
   },
   {
     id: 'pizza-2',
@@ -525,7 +525,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 85,
     rating: 4.8,
     category: 'Pizza',
-    image: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_21.png'
   },
 
   // 2. Tacos (Category: Tacos)
@@ -540,13 +540,13 @@ export const MENU_ITEMS: MenuItem[] = [
     description: {
       ar: 'ثلاث قطع من أوراق التاكو الطرية محشوة بلحم بقري مطبوخ ببطء مع التوابل المغربية الفاخرة، البصل المكرمل وجبنة فيتا.',
       en: 'Three soft wheat tortillas loaded with 8-hour slow-cooked shredded beef, caramelized onions, fresh coriander, and local feta accent.',
-      fr: 'Trio de tortillas de blé garnies dâ€™un effiloché de bœuf confit 8h aux épices nobles, oignons caramélisés et coriandre frite.',
+      fr: 'Trio de tortillas de blé garnies d’un effiloché de bœuf confit 8h aux épices nobles, oignons caramélisés et coriandre frite.',
       es: 'Trío de tortillas de trigo rellenas de ternera desmechada a fuego lento de 8 horas, cebollas caramelizadas y un toque de feta.'
     },
     price: 75,
     rating: 4.9,
     category: 'Tacos',
-    image: 'https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?q=80&w=600&auto=format&fit=crop',
+    image: '/images/image_4.png',
     isSpecial: true
   },
 
@@ -568,7 +568,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 95,
     rating: 4.9,
     category: 'Chicken',
-    image: 'https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=600&auto=format&fit=crop',
+    image: '/images/image_37.png',
     isSpecial: true
   },
 
@@ -590,7 +590,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 60,
     rating: 4.7,
     category: 'Salads',
-    image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_33.png'
   },
 
   // 5. Sandwiches (Category: Sandwiches)
@@ -611,7 +611,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 70,
     rating: 4.8,
     category: 'Sandwiches',
-    image: 'https://images.unsplash.com/photo-1567137459523-eff8d61dd796?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_37.png'
   },
 
   // 6. Meat Dishes (Category: Meat Dishes)
@@ -632,7 +632,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 100,
     rating: 4.95,
     category: 'Meat Dishes',
-    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600&auto=format&fit=crop',
+    image: '/images/image_4.png',
     isSpecial: true
   },
 
@@ -654,7 +654,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 50,
     rating: 4.85,
     category: 'Pastries',
-    image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_8.png'
   },
 
   // 8. Cakes (Category: Cakes)
@@ -675,7 +675,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 65,
     rating: 4.9,
     category: 'Cakes',
-    image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_41.png'
   },
 
   // 9. Crepes (Category: Crepes)
@@ -696,7 +696,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 55,
     rating: 4.8,
     category: 'Crepes',
-    image: 'https://images.unsplash.com/photo-1519676867240-f03562e64548?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_8-1.png'
   },
 
   // 10. Sausages (Category: Sausages)
@@ -717,7 +717,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 65,
     rating: 4.65,
     category: 'Sausages',
-    image: 'https://images.unsplash.com/photo-1541518763669-27fef04b14ea?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_4.png'
   },
 
   // 11. Breakfast (Category: Breakfast)
@@ -738,7 +738,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 70,
     rating: 4.98,
     category: 'Breakfast',
-    image: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=600&auto=format&fit=crop',
+    image: '/images/image_25.png',
     isSpecial: true
   },
 
@@ -760,7 +760,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 98,
     rating: 4.96,
     category: 'Lunch',
-    image: 'https://images.unsplash.com/photo-1541518763669-27fef04b14ea?q=80&w=600&auto=format&fit=crop',
+    image: '/images/image_29.png',
     isSpecial: true
   },
 
@@ -782,7 +782,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 85,
     rating: 4.88,
     category: 'Dinner',
-    image: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_17.png'
   },
 
   // 14. Drinks (Category: Drinks)
@@ -803,7 +803,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 50,
     rating: 4.75,
     category: 'Drinks',
-    image: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=600&auto=format&fit=crop'
+    image: '/images/image_26.png'
   },
 
   // 15. Coffee (Category: Coffee)
@@ -824,7 +824,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price: 50,
     rating: 4.97,
     category: 'Coffee',
-    image: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600&auto=format&fit=crop',
+    image: '/images/image_6.png',
     isSpecial: true
   }
 ];

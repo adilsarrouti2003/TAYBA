@@ -52,7 +52,7 @@ export default function About({ currentLang, darkMode }: AboutProps) {
 
             <div className="col-span-7 row-span-2 overflow-hidden rounded-2xl shadow-xl z-10 group cursor-pointer h-72 sm:h-96">
               <img 
-                src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=400&auto=format&fit=crop" 
+                src="/images/image_5.png" 
                 alt="Executive kitchen preparation" 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                 referrerPolicy="no-referrer"
@@ -61,7 +61,7 @@ export default function About({ currentLang, darkMode }: AboutProps) {
 
             <div className="col-span-5 overflow-hidden rounded-2xl shadow-lg z-10 group cursor-pointer h-36 sm:h-44">
               <img 
-                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=400&auto=format&fit=crop" 
+                src="/images/image_32.png" 
                 alt="Bread bakery" 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                 referrerPolicy="no-referrer"
@@ -70,7 +70,7 @@ export default function About({ currentLang, darkMode }: AboutProps) {
 
             <div className="col-span-5 overflow-hidden rounded-2xl shadow-lg z-10 group cursor-pointer h-40 sm:h-52">
               <img 
-                src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?q=80&w=400&auto=format&fit=crop" 
+                src="/images/image_22.png" 
                 alt="Benslimane mountain honey harvest" 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                 referrerPolicy="no-referrer"
